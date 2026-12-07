@@ -99,6 +99,11 @@ nav a.btn{margin-left:6px;}
 .more{margin:22px 0 0; font-weight:700;}
 .more a{color:var(--green);}
 .more a:hover{text-decoration:underline;}
+.areas{font-weight:700; font-size:18px; margin:0 0 12px;}
+.faq{display:grid; gap:12px;}
+.faq details{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:16px 20px;}
+.faq summary{font-weight:700; cursor:pointer;}
+.faq details p{margin:10px 0 0; color:var(--gray);}
 
 .grid{display:grid; grid-template-columns:repeat(12, 1fr); gap:20px;}
 .card{
